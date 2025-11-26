@@ -1,0 +1,36 @@
+body {
+    background-color:linen;
+}
+
+p {
+    font-size: 18px;
+}
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+}
+
+input.form-control {
+    margin-top: 5px;
+    border-radius: 8px;
+}
+
+#botonCasa {
+    background-color:rgb(124, 92, 49);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#botonCasa:hover {
+    background-color:rgb(146, 114, 72);
+}
+
+#casaInfo h2 {
+    font-weight: bold;
+}
+
